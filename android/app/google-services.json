@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "351005733347",
+    "project_id": "carrentalarl",
+    "storage_bucket": "carrentalarl.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351005733347:android:b09f9dd9c334f58f7470d6",
+        "android_client_info": {
+          "package_name": "com.example.arltrackadmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "351005733347-7kucdfm45a4s2aeoh2u1q1su303lb23h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBruLoBGphozIcQK2M5Kk131uy4c6kMiZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "351005733347-7kucdfm45a4s2aeoh2u1q1su303lb23h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "351005733347-4pa5m6744j7h6mmgstc8r05a7df3uf47.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.arltrack"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351005733347:android:accaf6adda8c95167470d6",
+        "android_client_info": {
+          "package_name": "com.example.arltracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "351005733347-j28g1ismrjdki2i5ud2osskarp6gjk4e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.arltracker",
+            "certificate_hash": "220e6da98ea53bd4ac04114158bde46ed67fde34"
+          }
+        },
+        {
+          "client_id": "351005733347-7kucdfm45a4s2aeoh2u1q1su303lb23h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBruLoBGphozIcQK2M5Kk131uy4c6kMiZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "351005733347-7kucdfm45a4s2aeoh2u1q1su303lb23h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "351005733347-4pa5m6744j7h6mmgstc8r05a7df3uf47.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.arltrack"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
